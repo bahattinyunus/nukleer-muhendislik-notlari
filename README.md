@@ -109,3 +109,7 @@ Bu proje, açık kaynaklı öğrenimi ve paylaşımı desteklemek amacıyla **MI
 ```
 
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
